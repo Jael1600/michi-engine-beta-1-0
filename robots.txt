@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jael1600.github.io/michi-engine-beta-1-0/sitemap.xml
